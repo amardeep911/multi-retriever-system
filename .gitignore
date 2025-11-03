@@ -12,6 +12,7 @@ venv/
 .env/
 .env.*
 .DS_Store
+.env
 
 # Streamlit cache
 .streamlit/
@@ -29,3 +30,4 @@ data/processed/*
 
 # Logs
 *.log
+.env
