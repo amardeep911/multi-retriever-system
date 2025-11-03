@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+*.egg-info/
+
+# Virtual environment
+venv/
+.env/
+.env.*
+.DS_Store
+
+# Streamlit cache
+.streamlit/
+.cache/
+
+# Data folders
+data/raw/*
+data/indexes/*
+data/vector_db/*
+data/processed/*
+
+# VSCode / PyCharm
+.vscode/
+.idea/
+
+# Logs
+*.log
